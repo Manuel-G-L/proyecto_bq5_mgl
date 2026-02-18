@@ -1,0 +1,71 @@
+<header class="main-header">
+  <h1 class="neon-title">TOUGE MASTER</h1>
+</header>
+
+<!-- Contenedor -->
+<div class="touge-container">
+
+  <!-- Plantilla con todas las cards de los tramos -->
+  <div class="grid-tramos" *ngIf="tramos.length > 0">
+    <div class="card" *ngFor="let t of tramos" (click)="abrirModal(t)">
+      <div class="image-container">
+        <img [src]="IMG_URL + t.IMAGEN" [alt]="t.NOMBRE">
+      </div>
+      <div class="card-content">
+        <h2>{{ t.NOMBRE }}</h2>
+        <span class="view-more">VER DETALLES</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Al abrir el overlay -->
+  <div class="modal-overlay" *ngIf="tramoSeleccionado" (click)="cerrarModal()">
+    <div class="modal-content" (click)="$event.stopPropagation()">
+      <button class="close-btn" (click)="cerrarModal()">×</button>
+
+      <!-- Cuerpo del modal -->
+      <div class="modal-body">
+
+        <!-- Imagen -->
+        <div class="modal-img-side">
+          <img [src]="IMG_URL + tramoSeleccionado.IMAGEN" [alt]="tramoSeleccionado.NOMBRE">
+        </div>
+
+        <!-- Info del tramo -->
+        <div class="modal-info-side">
+
+          <!-- Localización del tramo -->
+          <h2 class="glow-text">{{ tramoSeleccionado.NOMBRE }}</h2>
+          <p class="location">Región: {{ tramoSeleccionado.UBICACION }}</p>
+          <hr class="neon-hr">
+
+          <!-- Estadisticas del tramo -->
+          <div class="stats">
+            <div class="stat-box">
+              <small>DIFICULTAD</small>
+              <p>{{ tramoSeleccionado.DIFICULTAD }}</p>
+            </div>
+            <div class="stat-box">
+              <small>MEJORES COCHES</small>
+              <p>{{ tramoSeleccionado.COCHES_TOP }}</p>
+            </div>
+          </div>
+
+          <!-- Descripción del tramo -->
+          <p class="description">{{ tramoSeleccionado.DESCRIPCION }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-content">
+      <p class="jp-text">著作権 © 2026 TOUGE MASTER - 全著作権所有</p>
+      <p class="credits">Made by:
+        <a href="https://github.com/Manuel-G-L" target="_blank" class="author-link">Manuel Gil</a>
+      </p>
+    </div>
+  </footer>
+
+</div>

@@ -1,0 +1,46 @@
+{
+  "hash": "7e3bd40a",
+  "configHash": "c4f83aa0",
+  "lockfileHash": "394fda94",
+  "browserHash": "8f990742",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "05002d38",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "3ef856cd",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "194a3662",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "c48ae6d8",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-JUQS4CWO": {
+      "file": "chunk-JUQS4CWO.js"
+    },
+    "chunk-TCMJSSAP": {
+      "file": "chunk-TCMJSSAP.js"
+    },
+    "chunk-6NXHLL2T": {
+      "file": "chunk-6NXHLL2T.js"
+    },
+    "chunk-GB3GA4WK": {
+      "file": "chunk-GB3GA4WK.js"
+    }
+  }
+}
